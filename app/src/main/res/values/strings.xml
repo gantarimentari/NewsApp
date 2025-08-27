@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">News</string>
+    <string name="news_title">Cambodia and Thailand agree to \'immediate and unconditional ceasefire\'</string>
+    <string name="summary">Summary</string>
+    <string name="news_content">\tCambodia and Thailand have agreed to an \"immediate and unconditional ceasefire\" following peace talks.\n\t\n Malaysia\'s leader Anwar Ibrahim said the ceasefire would take effect from midnight local time, adding: \"This is a vital first step to a de-escalation and a restoration of peace and security\".\n\t\n At least 33 people have been killed and thousands displaced since 24 July when fighting escalated following months of tensions.\n\t\n The talks were held after US President Donald Trump asked both nations to agree to a ceasefire as a pre-condition to their respective trade talks with Washington.\n\t\n The dispute between the two South East Asian nations dates back to over a century, when their borders were drawn following the French occupation of Cambodia.
+    </string>
+    <string name="penyusun">larasati ayu gantari</string>
+</resources>
